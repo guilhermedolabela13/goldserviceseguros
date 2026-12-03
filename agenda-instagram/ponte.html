@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><title>ponte</title></head><body>
+<p id="s">carregando...</p>
+<script>
+(async function(){
+  var base='https://raw.githubusercontent.com/guilhermedolabela13/goldserviceseguros/claude/project-thread-ejz1u5/agenda-instagram/';
+  var s=document.getElementById('s');
+  try{
+    var posts=await (await fetch(base+'posts.json')).json();
+    var out={};
+    for (var p of posts){
+      var files=[];
+      for (var i=1;i<=p.slides;i++){
+        var n='slide-0'+i+'.png';
+        var b=await (await fetch(base+'slides/'+p.id+'/'+n)).blob();
+        files.push(new File([b],p.id+'-'+n,{type:'image/png'}));
+      }
+      out[p.id]=files;
+      s.textContent='ok '+Object.keys(out).length;
+    }
+    var tgt=window.opener;
+    if(!tgt){s.textContent='sem opener';return;}
+    tgt.postMessage({goldFiles:out, goldPosts:posts},'*');
+    s.textContent='enviado '+Object.keys(out).length;
+    setTimeout(function(){window.close()},1500);
+  }catch(e){s.textContent='erro '+e;}
+})();
+</script></body></html>
