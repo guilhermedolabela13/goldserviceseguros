@@ -1,5 +1,35 @@
 [
  {
+  "id": "07-manifesto",
+  "titulo": "Manifesto Gold",
+  "formato": "post",
+  "slides": 1,
+  "legenda": "Operação, relacionamento e suporte ficam com a gente. Ao corretor parceiro, sobra o que importa: vender.\n\n17 anos fazendo isso em Belo Horizonte.",
+  "hashtags": [
+   "#corretordeseguros",
+   "#assessoriadeseguros",
+   "#goldserviceseguros"
+  ],
+  "data": "2026-12-03",
+  "hora": "19:00",
+  "texto": "Operação, relacionamento e suporte ficam com a gente. Ao corretor parceiro, sobra o que importa: vender.\n\n17 anos fazendo isso em Belo Horizonte.\n\n#corretordeseguros #assessoriadeseguros #goldserviceseguros"
+ },
+ {
+  "id": "08-numeros-gold",
+  "titulo": "500+ corretores parceiros",
+  "formato": "post",
+  "slides": 1,
+  "legenda": "Mais de 500 corretores parceiros, 17 anos de mercado e cadastro aprovado em até 7 dias úteis. Esse é o tamanho da rede que você encontra na Gold.\n\nSeja parceiro: link na bio.",
+  "hashtags": [
+   "#corretordeseguros",
+   "#assessoriadeseguros",
+   "#goldserviceseguros"
+  ],
+  "data": "2026-12-04",
+  "hora": "12:00",
+  "texto": "Mais de 500 corretores parceiros, 17 anos de mercado e cadastro aprovado em até 7 dias úteis. Esse é o tamanho da rede que você encontra na Gold.\n\nSeja parceiro: link na bio.\n\n#corretordeseguros #assessoriadeseguros #goldserviceseguros"
+ },
+ {
   "id": "01-renovacao-30-dias",
   "titulo": "Renovação começa 30 dias antes",
   "formato": "carrossel",
@@ -10,7 +40,10 @@
    "#renovacao",
    "#mercadosegurador",
    "#goldserviceseguros"
-  ]
+  ],
+  "data": "2026-12-07",
+  "hora": "12:00",
+  "texto": "Renovação bem feita começa 30 dias antes do vencimento. Revisar aos 30, cotar aos 20 e fechar aos 10 dá tempo de conversar com o cliente, comparar seguradoras e evitar a corrida da última semana.\n\nSalve este post para montar o seu calendário e mande para um colega corretor.\n\n#corretordeseguros #renovacao #mercadosegurador #goldserviceseguros"
  },
  {
   "id": "02-nova-lei-do-seguro",
@@ -23,33 +56,10 @@
    "#leidoseguro",
    "#mercadosegurador",
    "#goldserviceseguros"
-  ]
- },
- {
-  "id": "03-cross-sell-auto",
-  "titulo": "Cross-sell: o cliente de auto é a sua melhor carteira",
-  "formato": "carrossel",
-  "slides": 4,
-  "legenda": "O cliente que já tem o seguro do carro com você é o caminho mais curto para ampliar a carteira. Residencial, vida, empresarial e previdência entram naturalmente na conversa de renovação.\n\nQual desses você mais vende hoje? Conta nos comentários.",
-  "hashtags": [
-   "#corretordeseguros",
-   "#vendas",
-   "#crosssell",
-   "#goldserviceseguros"
-  ]
- },
- {
-  "id": "04-mitos-do-seguro",
-  "titulo": "3 mitos que travam a venda",
-  "formato": "carrossel",
-  "slides": 5,
-  "legenda": "Três crenças que aparecem toda semana na mesa do corretor, e como responder a cada uma com clareza.\n\nQual mito você mais escuta? Deixe nos comentários que a gente faz a parte 2.",
-  "hashtags": [
-   "#corretordeseguros",
-   "#segurodevida",
-   "#seguroresidencial",
-   "#goldserviceseguros"
-  ]
+  ],
+  "data": "2026-12-08",
+  "hora": "12:00",
+  "texto": "A Lei 15.040/2024, o novo marco dos contratos de seguro, está em vigor desde dezembro de 2025. Separamos três pontos que mexem direto com a rotina da corretora: prazo de entrega de documentos, exclusões em destaque e interpretação a favor do segurado.\n\nSalve para consultar e envie para o seu time.\n\n#corretordeseguros #leidoseguro #mercadosegurador #goldserviceseguros"
  },
  {
   "id": "05-atendimento-por-pessoa",
@@ -61,7 +71,26 @@
    "#corretordeseguros",
    "#assessoriadeseguros",
    "#goldserviceseguros"
-  ]
+  ],
+  "data": "2026-12-09",
+  "hora": "12:00",
+  "texto": "Corretor não pode esperar fila. Na Gold, o parceiro fala com uma pessoa que conhece a carteira dele, e acessa várias seguradoras com um cadastro só.\n\nQuer operar assim? Link na bio.\n\n#corretordeseguros #assessoriadeseguros #goldserviceseguros"
+ },
+ {
+  "id": "17-checklist-chuvas",
+  "titulo": "Checklist da temporada de chuvas",
+  "formato": "carrossel",
+  "slides": 4,
+  "legenda": "Dezembro é pico da temporada de chuvas em boa parte do país. Ainda dá tempo de revisar alagamento, vendaval, danos elétricos e lucros cessantes com a carteira, antes do próximo temporal.\n\nSalve o checklist e mande para um colega corretor.",
+  "hashtags": [
+   "#corretordeseguros",
+   "#chuvas",
+   "#seguroresidencial",
+   "#goldserviceseguros"
+  ],
+  "data": "2026-12-10",
+  "hora": "12:00",
+  "texto": "Dezembro é pico da temporada de chuvas em boa parte do país. Ainda dá tempo de revisar alagamento, vendaval, danos elétricos e lucros cessantes com a carteira, antes do próximo temporal.\n\nSalve o checklist e mande para um colega corretor.\n\n#corretordeseguros #chuvas #seguroresidencial #goldserviceseguros"
  },
  {
   "id": "06-seja-parceiro",
@@ -74,31 +103,26 @@
    "#assessoriadeseguros",
    "#belohorizonte",
    "#goldserviceseguros"
-  ]
+  ],
+  "data": "2026-12-11",
+  "hora": "12:00",
+  "texto": "Cadastro, aprovação em até 7 dias úteis e acesso às seguradoras parceiras. É assim que o corretor começa a operar com a Gold.\n\nCadastre-se pelo link na bio ou chame no WhatsApp (31) 98990-7238.\n\n#corretordeseguros #assessoriadeseguros #belohorizonte #goldserviceseguros"
  },
  {
-  "id": "07-manifesto",
-  "titulo": "Manifesto Gold",
-  "formato": "post",
-  "slides": 1,
-  "legenda": "Operação, relacionamento e suporte ficam com a gente. Ao corretor parceiro, sobra o que importa: vender.\n\n17 anos fazendo isso em Belo Horizonte.",
+  "id": "03-cross-sell-auto",
+  "titulo": "Cross-sell: o cliente de auto é a sua melhor carteira",
+  "formato": "carrossel",
+  "slides": 4,
+  "legenda": "O cliente que já tem o seguro do carro com você é o caminho mais curto para ampliar a carteira. Residencial, vida, empresarial e previdência entram naturalmente na conversa de renovação.\n\nQual desses você mais vende hoje? Conta nos comentários.",
   "hashtags": [
    "#corretordeseguros",
-   "#assessoriadeseguros",
+   "#vendas",
+   "#crosssell",
    "#goldserviceseguros"
-  ]
- },
- {
-  "id": "08-numeros-gold",
-  "titulo": "500+ corretores parceiros",
-  "formato": "post",
-  "slides": 1,
-  "legenda": "Mais de 500 corretores parceiros, 17 anos de mercado e cadastro aprovado em até 7 dias úteis. Esse é o tamanho da rede que você encontra na Gold.\n\nSeja parceiro: link na bio.",
-  "hashtags": [
-   "#corretordeseguros",
-   "#assessoriadeseguros",
-   "#goldserviceseguros"
-  ]
+  ],
+  "data": "2026-12-14",
+  "hora": "12:00",
+  "texto": "O cliente que já tem o seguro do carro com você é o caminho mais curto para ampliar a carteira. Residencial, vida, empresarial e previdência entram naturalmente na conversa de renovação.\n\nQual desses você mais vende hoje? Conta nos comentários.\n\n#corretordeseguros #vendas #crosssell #goldserviceseguros"
  },
  {
   "id": "09-sinistro-auto-passo-a-passo",
@@ -111,46 +135,26 @@
    "#sinistro",
    "#seguroauto",
    "#goldserviceseguros"
-  ]
+  ],
+  "data": "2026-12-15",
+  "hora": "12:00",
+  "texto": "Na hora do sinistro, o primeiro telefonema do cliente costuma ser para o corretor. Ter um roteiro claro faz toda a diferença: segurança primeiro, aviso à seguradora e acompanhamento até o fim.\n\nSalve este passo a passo e envie para um colega corretor.\nProcedimentos e documentos podem variar conforme a seguradora.\n\n#corretordeseguros #sinistro #seguroauto #goldserviceseguros"
  },
  {
-  "id": "10-manifesto-faz-nao-faz",
-  "titulo": "O que a Gold faz e o que não faz",
+  "id": "04-mitos-do-seguro",
+  "titulo": "3 mitos que travam a venda",
   "formato": "carrossel",
   "slides": 5,
-  "legenda": "Seguro não é produto de prateleira. É uma decisão sobre o patrimônio de alguém, e o corretor é quem conduz essa conversa.\n\nO papel da Gold é tirar do seu caminho o que não é venda: operação, cotação e acompanhamento. O cliente continua sendo seu.\n\nMande para um colega que ainda faz tudo sozinho.",
+  "legenda": "Três crenças que aparecem toda semana na mesa do corretor, e como responder a cada uma com clareza.\n\nQual mito você mais escuta? Deixe nos comentários que a gente faz a parte 2.",
   "hashtags": [
    "#corretordeseguros",
-   "#assessoriadeseguros",
-   "#mercadosegurador",
-   "#goldserviceseguros"
-  ]
- },
- {
-  "id": "11-reel-sinistro-negado",
-  "titulo": "Reel: por que um sinistro é negado",
-  "formato": "reel",
-  "slides": 6,
-  "legenda": "ROTEIRO DO REEL (30–40 s, legendas na tela)\n\n0–3 s · Gancho, fundador na câmera: \"O dia em que um sinistro não foi indenizado. E por quê.\"\n3–10 s · Contexto: conte um caso real e anonimizado da Gold (sem nome de cliente nem de seguradora).\n10–30 s · Os 4 motivos das telas 01 a 04, um por corte.\n30–35 s · CTA: \"Antes de fechar, revise o perfil com a Gold.\"\n\nLEGENDA DO POST\nQuase toda negativa de sinistro começa na venda. Informação divergente, cobertura que o cliente achava que tinha, parcela atrasada ou risco que mudou sem aviso.\n\nSalve e use como checklist antes da próxima proposta.",
-  "hashtags": [
-   "#corretordeseguros",
-   "#sinistro",
-   "#seguroauto",
-   "#goldserviceseguros"
-  ]
- },
- {
-  "id": "12-exclusoes-residencial",
-  "titulo": "3 exclusões do seguro residencial",
-  "formato": "carrossel",
-  "slides": 4,
-  "legenda": "A maior parte das reclamações no residencial vem de algo que estava escrito, mas ninguém leu. Desgaste, infiltração gradual e objetos de valor sem declaração costumam ficar de fora.\n\nAs regras variam por produto e seguradora. Salve este post e revise com o cliente na próxima venda.",
-  "hashtags": [
-   "#corretordeseguros",
+   "#segurodevida",
    "#seguroresidencial",
-   "#condicoesgerais",
    "#goldserviceseguros"
-  ]
+  ],
+  "data": "2026-12-16",
+  "hora": "12:00",
+  "texto": "Três crenças que aparecem toda semana na mesa do corretor, e como responder a cada uma com clareza.\n\nQual mito você mais escuta? Deixe nos comentários que a gente faz a parte 2.\n\n#corretordeseguros #segurodevida #seguroresidencial #goldserviceseguros"
  },
  {
   "id": "13-credenciais-gold",
@@ -162,59 +166,10 @@
    "#corretordeseguros",
    "#assessoriadeseguros",
    "#goldserviceseguros"
-  ]
- },
- {
-  "id": "14-por-que-auto-encarece",
-  "titulo": "Por que o seguro auto encarece",
-  "formato": "carrossel",
-  "slides": 5,
-  "legenda": "Reajuste explicado é cliente mantido. Custo de reparo, roubo e furto na região e frequência de sinistros pesam no preço do seguro auto, e o perfil do cliente faz o resto.\n\nUse o checklist na próxima renovação e mande para um colega.",
-  "hashtags": [
-   "#corretordeseguros",
-   "#seguroauto",
-   "#renovacao",
-   "#goldserviceseguros"
-  ]
- },
- {
-  "id": "15-reel-bastidores-cotacao",
-  "titulo": "Reel: bastidores de uma cotação",
-  "formato": "reel",
-  "slides": 3,
-  "legenda": "ROTEIRO DO REEL (30–40 s, legendas na tela)\n\n0–3 s · Gancho: tela do celular recebendo o pedido. \"O que acontece depois que você manda a cotação?\"\n3–28 s · Equipe real em ação, um corte por passo (atender, ler o risco, cotar, enviar).\n28–35 s · CTA: \"Teste com a sua próxima cotação.\"\n\nConfira os passos com a equipe antes de gravar.\n\nLEGENDA DO POST\nPedido recebido, risco lido, seguradoras comparadas e proposta na sua mão. Atendimento por pessoa, não por protocolo.\n\nComente \"cotação\" que a gente chama você.",
-  "hashtags": [
-   "#corretordeseguros",
-   "#bastidores",
-   "#assessoriadeseguros",
-   "#goldserviceseguros"
-  ]
- },
- {
-  "id": "16-mitos-vida-sucessao",
-  "titulo": "Mitos do seguro de vida e sucessão",
-  "formato": "carrossel",
-  "slides": 5,
-  "legenda": "Seguro de vida é uma das ferramentas mais simples de planejamento sucessório, e muita gente ainda acha que ele entra no inventário. Não entra: o capital vai direto ao beneficiário.\n\nSalve para usar na próxima conversa com cliente de alta renda.",
-  "hashtags": [
-   "#corretordeseguros",
-   "#segurodevida",
-   "#sucessao",
-   "#goldserviceseguros"
-  ]
- },
- {
-  "id": "17-checklist-chuvas",
-  "titulo": "Checklist da temporada de chuvas",
-  "formato": "carrossel",
-  "slides": 4,
-  "legenda": "Outubro abre a temporada de chuvas em boa parte do país. É o momento certo para revisar alagamento, vendaval, danos elétricos e lucros cessantes com a carteira, antes do primeiro temporal.\n\nSalve o checklist e mande para um colega corretor.",
-  "hashtags": [
-   "#corretordeseguros",
-   "#chuvas",
-   "#seguroresidencial",
-   "#goldserviceseguros"
-  ]
+  ],
+  "data": "2026-12-17",
+  "hora": "12:00",
+  "texto": "Antes de fechar parceria, confira com quem você está falando. Gold Service Seguros, assessoria de seguros em Belo Horizonte desde 2009, CNPJ 10.875.768/0001-62.\n\nMais de 500 corretores parceiros, atendimento por pessoa e cadastro aprovado em até 7 dias úteis.\n\n#corretordeseguros #assessoriadeseguros #goldserviceseguros"
  },
  {
   "id": "18-mande-sua-cotacao",
@@ -227,19 +182,121 @@
    "#cotacao",
    "#assessoriadeseguros",
    "#goldserviceseguros"
-  ]
+  ],
+  "data": "2026-12-18",
+  "hora": "12:00",
+  "texto": "Tem uma cotação parada aí? Mande para a Gold. Uma pessoa da equipe atende e compara seguradoras parceiras com o seu cadastro único.\n\nChame no direct ou no WhatsApp do link da bio.\n\n#corretordeseguros #cotacao #assessoriadeseguros #goldserviceseguros"
+ },
+ {
+  "id": "12-exclusoes-residencial",
+  "titulo": "3 exclusões do seguro residencial",
+  "formato": "carrossel",
+  "slides": 4,
+  "legenda": "A maior parte das reclamações no residencial vem de algo que estava escrito, mas ninguém leu. Desgaste, infiltração gradual e objetos de valor sem declaração costumam ficar de fora.\n\nAs regras variam por produto e seguradora. Salve este post e revise com o cliente na próxima venda.",
+  "hashtags": [
+   "#corretordeseguros",
+   "#seguroresidencial",
+   "#condicoesgerais",
+   "#goldserviceseguros"
+  ],
+  "data": "2026-12-21",
+  "hora": "12:00",
+  "texto": "A maior parte das reclamações no residencial vem de algo que estava escrito, mas ninguém leu. Desgaste, infiltração gradual e objetos de valor sem declaração costumam ficar de fora.\n\nAs regras variam por produto e seguradora. Salve este post e revise com o cliente na próxima venda.\n\n#corretordeseguros #seguroresidencial #condicoesgerais #goldserviceseguros"
+ },
+ {
+  "id": "14-por-que-auto-encarece",
+  "titulo": "Por que o seguro auto encarece",
+  "formato": "carrossel",
+  "slides": 5,
+  "legenda": "Reajuste explicado é cliente mantido. Custo de reparo, roubo e furto na região e frequência de sinistros pesam no preço do seguro auto, e o perfil do cliente faz o resto.\n\nUse o checklist na próxima renovação e mande para um colega.",
+  "hashtags": [
+   "#corretordeseguros",
+   "#seguroauto",
+   "#renovacao",
+   "#goldserviceseguros"
+  ],
+  "data": "2026-12-22",
+  "hora": "12:00",
+  "texto": "Reajuste explicado é cliente mantido. Custo de reparo, roubo e furto na região e frequência de sinistros pesam no preço do seguro auto, e o perfil do cliente faz o resto.\n\nUse o checklist na próxima renovação e mande para um colega.\n\n#corretordeseguros #seguroauto #renovacao #goldserviceseguros"
+ },
+ {
+  "id": "10-manifesto-faz-nao-faz",
+  "titulo": "O que a Gold faz e o que não faz",
+  "formato": "carrossel",
+  "slides": 5,
+  "legenda": "Seguro não é produto de prateleira. É uma decisão sobre o patrimônio de alguém, e o corretor é quem conduz essa conversa.\n\nO papel da Gold é tirar do seu caminho o que não é venda: operação, cotação e acompanhamento. O cliente continua sendo seu.\n\nMande para um colega que ainda faz tudo sozinho.",
+  "hashtags": [
+   "#corretordeseguros",
+   "#assessoriadeseguros",
+   "#mercadosegurador",
+   "#goldserviceseguros"
+  ],
+  "data": "2026-12-23",
+  "hora": "12:00",
+  "texto": "Seguro não é produto de prateleira. É uma decisão sobre o patrimônio de alguém, e o corretor é quem conduz essa conversa.\n\nO papel da Gold é tirar do seu caminho o que não é venda: operação, cotação e acompanhamento. O cliente continua sendo seu.\n\nMande para um colega que ainda faz tudo sozinho.\n\n#corretordeseguros #assessoriadeseguros #mercadosegurador #goldserviceseguros"
+ },
+ {
+  "id": "16-mitos-vida-sucessao",
+  "titulo": "Mitos do seguro de vida e sucessão",
+  "formato": "carrossel",
+  "slides": 5,
+  "legenda": "Seguro de vida é uma das ferramentas mais simples de planejamento sucessório, e muita gente ainda acha que ele entra no inventário. Não entra: o capital vai direto ao beneficiário.\n\nSalve para usar na próxima conversa com cliente de alta renda.",
+  "hashtags": [
+   "#corretordeseguros",
+   "#segurodevida",
+   "#sucessao",
+   "#goldserviceseguros"
+  ],
+  "data": "2027-01-05",
+  "hora": "12:00",
+  "texto": "Seguro de vida é uma das ferramentas mais simples de planejamento sucessório, e muita gente ainda acha que ele entra no inventário. Não entra: o capital vai direto ao beneficiário.\n\nSalve para usar na próxima conversa com cliente de alta renda.\n\n#corretordeseguros #segurodevida #sucessao #goldserviceseguros"
+ },
+ {
+  "id": "11-reel-sinistro-negado",
+  "titulo": "Reel: por que um sinistro é negado",
+  "formato": "reel",
+  "slides": 6,
+  "legenda": "Quase toda negativa de sinistro começa na venda. Informação divergente, cobertura que o cliente achava que tinha, parcela atrasada ou risco que mudou sem aviso.\n\nSalve e use como checklist antes da próxima proposta.",
+  "hashtags": [
+   "#corretordeseguros",
+   "#sinistro",
+   "#seguroauto",
+   "#goldserviceseguros"
+  ],
+  "data": "2027-01-06",
+  "hora": "12:00",
+  "texto": "Quase toda negativa de sinistro começa na venda. Informação divergente, cobertura que o cliente achava que tinha, parcela atrasada ou risco que mudou sem aviso.\n\nSalve e use como checklist antes da próxima proposta.\n\n#corretordeseguros #sinistro #seguroauto #goldserviceseguros"
+ },
+ {
+  "id": "15-reel-bastidores-cotacao",
+  "titulo": "Reel: bastidores de uma cotação",
+  "formato": "reel",
+  "slides": 3,
+  "legenda": "O que acontece depois que você manda uma cotação para a Gold? Pedido recebido, risco lido, seguradoras comparadas e proposta na sua mão. Atendimento por pessoa, não por protocolo.\n\nComente \"cotação\" que a gente chama você.",
+  "hashtags": [
+   "#corretordeseguros",
+   "#bastidores",
+   "#assessoriadeseguros",
+   "#goldserviceseguros"
+  ],
+  "data": "2027-01-07",
+  "hora": "12:00",
+  "texto": "O que acontece depois que você manda uma cotação para a Gold? Pedido recebido, risco lido, seguradoras comparadas e proposta na sua mão. Atendimento por pessoa, não por protocolo.\n\nComente \"cotação\" que a gente chama você.\n\n#corretordeseguros #bastidores #assessoriadeseguros #goldserviceseguros"
  },
  {
   "id": "19-linkedin-do-o",
   "titulo": "LinkedIn: D&O para corretores",
   "formato": "documento LinkedIn",
   "slides": 6,
-  "legenda": "D&O ainda é pouco oferecido e muito necessário. Ele protege o patrimônio pessoal de quem administra uma empresa contra reclamações por atos de gestão.\n\nSe você já atende o empresarial de um cliente, a conversa sobre D&O é o próximo passo natural. Baixe o documento e salve para consultar.",
+  "legenda": "D&O ainda é pouco oferecido e muito necessário. Ele protege o patrimônio pessoal de quem administra uma empresa contra reclamações por atos de gestão.\n\nSe você já atende o empresarial de um cliente, a conversa sobre D&O é o próximo passo natural. Salve este carrossel para consultar.",
   "hashtags": [
    "#corretordeseguros",
    "#DeO",
    "#seguroempresarial",
    "#goldserviceseguros"
-  ]
+  ],
+  "data": "2027-01-08",
+  "hora": "12:00",
+  "texto": "D&O ainda é pouco oferecido e muito necessário. Ele protege o patrimônio pessoal de quem administra uma empresa contra reclamações por atos de gestão.\n\nSe você já atende o empresarial de um cliente, a conversa sobre D&O é o próximo passo natural. Salve este carrossel para consultar.\n\n#corretordeseguros #DeO #seguroempresarial #goldserviceseguros"
  }
 ]
