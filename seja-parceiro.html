@@ -131,9 +131,14 @@
         <p style="font-size:17px;color:rgba(255,255,255,0.7);margin:0;line-height:1.6;max-width:420px;font-weight:400">Preencha seus dados e a equipe Gold entra em contato em até 1 dia útil.</p>
       </div>
 
-      <form name="cadastro-corretor" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/obrigado.html" style="background:var(--white);color:var(--brand-navy);border-radius:20px;padding:40px">
-        <input type="hidden" name="form-name" value="cadastro-corretor">
-        <p style="display:none"><label>Não preencher: <input name="bot-field"></label></p>
+      <form name="cadastro-corretor" method="POST" action="https://formsubmit.co/victor@goldseguros.com.br" style="background:var(--white);color:var(--brand-navy);border-radius:20px;padding:40px">
+        <input type="hidden" name="_subject" value="Novo cadastro de corretor parceiro (site)">
+        <input type="hidden" name="_cc" value="matheus@goldseguros.com.br">
+        <input type="hidden" name="_next" value="https://goldserviceseguros.com.br/obrigado.html">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="origem" value="">
+        <p style="display:none"><label>Não preencher: <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
         <div class="grid grid-2 form-grid-2">
           <div class="form-field">
             <label>Nome completo</label>
@@ -218,5 +223,6 @@
     document.addEventListener('keydown', function(e) { if (e.key === 'Escape') close(); });
   })();
 </script>
+<script src="assets/js/form-origem.js"></script>
 </body>
 </html>
