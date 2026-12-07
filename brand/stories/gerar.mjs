@@ -72,6 +72,7 @@ for(const d of C.destaques){
       case 'checklist':body=`${t(s.titulo,'m')}<div class="card">${s.itens.map(x=>`<div class="check"><i>✓</i><span>${md(x)}</span></div>`).join('')}</div>`;break;
       case 'grade':body=`${t(s.titulo,'m')}<div class="grade">${s.itens.map(x=>`<div class="card"><span></span><h3>${x}</h3></div>`).join('')}</div>${s.nota?`<p class="nota">${s.nota}</p>`:''}`;break;
       case 'dado':body=`<span class="num">${s.numero}${s.unidade?`<small> ${s.unidade}</small>`:''}</span>${t(s.titulo,'m')}${s.corpo?`<div class="fio"></div><p class="apoio">${md(s.corpo)}</p>`:''}`;break;
+      case 'texto':body=`${t(s.titulo)}<div class="fio"></div><p class="apoio">${md(s.corpo)}</p>`;break;
       case 'cta':body=`${t(s.titulo)}<div class="fio"></div><p class="apoio">${md(s.corpo)}</p>`;break;
     }
     const logo=cls==='navy'?'monograma.svg':'monograma-navy.svg';
@@ -99,6 +100,7 @@ function capa(d){
     monograma:`<img src="../../../carrosseis-v3/assets/monograma.svg" width="330">`,
     escudo:`<svg viewBox="0 0 200 200" width="380"><path d="M100 18l66 24v54c0 44-28 72-66 86-38-14-66-42-66-86V42z" ${st}/><path d="M68 102l24 24 42-46" ${st}/></svg>`,
     carro:`<svg viewBox="0 0 200 200" width="400"><path d="M24 128v-28l22-42h108l22 42v28z" ${st}/><path d="M40 100h120" ${st}/><circle cx="58" cy="140" r="16" fill="#061C37" ${st.replace('fill="none"','')}/><circle cx="142" cy="140" r="16" fill="#061C37" ${st.replace('fill="none"','')}/></svg>`,
+    pasta:`<svg viewBox="0 0 200 200" width="400"><path d="M24 64h152v110H24z" ${st}/><path d="M72 64V36h56v28" ${st}/><path d="M24 108h152" ${st}/><path d="M88 100v18h24v-18" ${st}/></svg>`,
     duvida:`<span style="font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500;font-size:480px;line-height:1;color:#D7B05A">?</span>`
   }[d.icone];
   return `${head('Capa '+d.nome)}<body class="navy" style="display:grid;place-items:center">
