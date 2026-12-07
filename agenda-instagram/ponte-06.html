@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><title>ponte-06</title></head><body><p id="s">carregando...</p><script>
+(async function(){var s=document.getElementById('s');try{
+var a='https://raw.githubusercontent.com/guilhermedolabela13/goldserviceseguros/claude/project-thread-dzlxa2/agenda-instagram/fix/06-slide-01.png';
+var o='https://raw.githubusercontent.com/guilhermedolabela13/goldserviceseguros/claude/project-thread-ejz1u5/agenda-instagram/slides/06-seja-parceiro/slide-0';
+var urls=[a,o+'2.png',o+'3.png',o+'4.png'],files=[];
+for(var i=0;i<urls.length;i++){var b=await (await fetch(urls[i])).blob();files.push(new File([b],'06-seja-parceiro-slide-0'+(i+1)+'.png',{type:'image/png'}));}
+window.opener.postMessage({goldFiles:{'06-novo':files}},'*');s.textContent='enviado';setTimeout(function(){window.close()},1500);
+}catch(e){s.textContent='erro '+e}})();
+</script></body></html>
