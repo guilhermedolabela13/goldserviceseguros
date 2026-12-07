@@ -1,0 +1,62 @@
+{
+ "link": "goldserviceseguros.com.br/seja-parceiro",
+ "url": "https://goldserviceseguros.com.br/seja-parceiro#form-cadastro",
+ "destaques": [
+  {"ordem": 1, "id": "duvidas", "nome": "Dúvidas", "icone": "duvida", "stories": [
+    {"layout":"capa","fundo":"04","titulo":"Antes do cadastro, *tire suas dúvidas.*","subtitulo":"O que o corretor pergunta antes de virar parceiro Gold."},
+    {"layout":"faq","cor":"claro","pergunta":"Quem pode ser *parceiro?*","resposta":"Corretor de seguros com registro SUSEP. O número é pedido no formulário de cadastro."},
+    {"layout":"faq","cor":"navy","pergunta":"Preciso negociar com *cada seguradora?*","resposta":"Não. O cadastro único dá acesso às seguradoras parceiras da Gold."},
+    {"layout":"faq","cor":"claro","pergunta":"Quanto tempo leva *a aprovação?*","resposta":"A equipe Gold analisa o cadastro em até 7 dias úteis."},
+    {"layout":"faq","cor":"navy","pergunta":"Quem é *a Gold?*","resposta":"Uma assessoria de seguros B2B de Belo Horizonte, há 17 anos no mercado, com mais de 500 corretores parceiros."},
+    {"layout":"cta","titulo":"Ficou alguma *dúvida?*","corpo":"Chame no direct ou no WhatsApp (31) 98990-7238. Para se cadastrar, toque no link."}
+  ]},
+  {"ordem": 2, "id": "sinistro", "nome": "Sinistro", "icone": "carro", "stories": [
+    {"layout":"capa","fundo":"09","titulo":"Sinistro de auto: o cliente liga para você *primeiro.*","subtitulo":"Como orientar em 3 passos."},
+    {"layout":"passos","cor":"claro","titulo":"O que dizer *ao cliente.*","itens":[
+      {"titulo":"Garantir a segurança","texto":"Sinalizar o local, chamar socorro se houver feridos e registrar boletim de ocorrência quando necessário."},
+      {"titulo":"Comunicar a seguradora","texto":"Avisar o quanto antes, pelos canais oficiais, com o número da apólice em mãos."},
+      {"titulo":"Acompanhar a regulação","texto":"Vistoria, orçamento e documentos: o corretor acompanha cada etapa."}]},
+    {"layout":"checklist","cor":"navy","titulo":"Peça para o cliente *separar:*","itens":["CNH e documento do veículo","Boletim de ocorrência, quando aplicável","Fotos do local e dos danos","Dados do terceiro envolvido","Número da apólice"]},
+    {"layout":"passos","cor":"claro","titulo":"Não houve *indenização?*","nota":"4 motivos que o corretor pode evitar antes de vender.","itens":[
+      {"titulo":"Informação diferente da realidade","texto":"Condutor principal, CEP de pernoite ou uso do veículo informados de outro jeito."},
+      {"titulo":"Cobertura não contratada","texto":"Ninguém mostrou o que estava e o que não estava na apólice."},
+      {"titulo":"Parcela em atraso","texto":"Pode suspender ou cancelar a cobertura, conforme o contrato."},
+      {"titulo":"Risco agravado sem aviso","texto":"Mudanças relevantes precisam ser comunicadas à seguradora."}]},
+    {"layout":"cta","titulo":"Sinistro travado? *A Gold acompanha com você.*","corpo":"Suporte da equipe Gold junto às seguradoras parceiras. Seja parceiro: o cadastro está no link."}
+  ]},
+  {"ordem": 3, "id": "produtos", "nome": "Produtos", "icone": "escudo", "stories": [
+    {"layout":"capa","fundo":"03","titulo":"Um cadastro, *todos os ramos.*","subtitulo":"Seguradoras parceiras em vida, auto, residencial, empresarial, saúde e previdência."},
+    {"layout":"grade","cor":"claro","titulo":"Ramos para a sua *carteira.*","itens":["Auto","Residencial","Vida","Empresarial","Saúde","Previdência"],"nota":"Condições e coberturas variam conforme a seguradora."},
+    {"layout":"passos","cor":"navy","titulo":"Quem tem carro, normalmente *também tem:*","itens":[
+      {"titulo":"Casa ou apartamento","texto":"Residencial, para quem é dono e para quem aluga."},
+      {"titulo":"Família que depende da renda","texto":"Vida, com coberturas que vão além do falecimento."},
+      {"titulo":"Um negócio próprio","texto":"Empresarial, para o ponto, o estoque e a operação."},
+      {"titulo":"Planos para o futuro","texto":"Previdência, para começar cedo e com disciplina."}]},
+    {"layout":"capa","fundo":"18","titulo":"Mande sua próxima cotação *para a Gold.*","subtitulo":"Uma pessoa da equipe atende você e compara as seguradoras parceiras."},
+    {"layout":"cta","titulo":"Venda todos os ramos *com um cadastro.*","corpo":"Cadastro de corretor parceiro no link, aprovado em até 7 dias úteis."}
+  ]},
+  {"ordem": 4, "id": "quem-somos", "nome": "Quem somos", "icone": "monograma", "stories": [
+    {"layout":"capa","fundo":"07","titulo":"“Cuidamos do que ninguém cuida: tirar do caminho do corretor *tudo o que não é venda.*”","subtitulo":"Gold Service Seguros · assessoria desde 2009"},
+    {"layout":"dado","cor":"claro","numero":"17","unidade":"anos","titulo":"de assessoria a corretores, *desde 2009.*","corpo":"Gold Service Seguros · Belo Horizonte, MG"},
+    {"layout":"dado","cor":"navy","numero":"500+","titulo":"corretores parceiros operam *com a Gold.*","corpo":"Operação, relacionamento e suporte ficam com a gente. Ao corretor, sobra vender."},
+    {"layout":"passos","cor":"claro","titulo":"Como a Gold *opera.*","itens":[
+      {"titulo":"Relacionamento direto","texto":"Sem fila e sem call center: contato direto com a equipe Gold."},
+      {"titulo":"Parceria próxima","texto":"Acompanhamos o corretor do cadastro ao pós-venda."},
+      {"titulo":"Foco no corretor","texto":"Resolvemos a operação para você vender mais."}]},
+    {"layout":"cta","titulo":"Faça parte da *rede Gold.*","corpo":"Cadastro de corretor parceiro no link, aprovado em até 7 dias úteis."}
+  ]},
+  {"ordem": 5, "id": "seja-parceiro", "nome": "Seja parceiro", "icone": "parceiro", "stories": [
+    {"layout":"capa","fundo":"06","titulo":"Sua próxima venda pode ser *amanhã.*","subtitulo":"Como virar corretor parceiro Gold em 3 passos."},
+    {"layout":"passos","cor":"navy","titulo":"Do cadastro à *primeira venda.*","itens":[
+      {"titulo":"Cadastro","texto":"Formulário rápido com seus dados e número SUSEP."},
+      {"titulo":"Aprovação","texto":"Análise da equipe Gold em até 7 dias úteis."},
+      {"titulo":"Comece a vender","texto":"Acesso liberado às seguradoras parceiras."}]},
+    {"layout":"passos","cor":"claro","titulo":"O que muda *com a Gold.*","itens":[
+      {"titulo":"Cadastro único","texto":"Acesso às seguradoras parceiras sem negociar com cada uma."},
+      {"titulo":"Atendimento por pessoa","texto":"Gente que conhece a sua carteira, não protocolo."},
+      {"titulo":"Campanhas para parceiros","texto":"Prêmios para quem bate meta, como o Vendeu Ganhou."}]},
+    {"layout":"checklist","cor":"navy","titulo":"Tenha em mãos *para o cadastro:*","itens":["Nome completo","Número SUSEP","E-mail","Telefone","Cidade e estado"]},
+    {"layout":"cta","titulo":"Cadastro aprovado em *7 dias úteis.*","corpo":"Toque no link e preencha o formulário de corretor parceiro."}
+  ]}
+ ]
+}
