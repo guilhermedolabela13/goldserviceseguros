@@ -1,0 +1,6 @@
+<!doctype html><html><head><meta charset="utf-8"><title>ponte-logo</title></head><body><p id="s">carregando...</p><script>
+(async function(){var s=document.getElementById('s');try{
+var b=await (await fetch('https://raw.githubusercontent.com/guilhermedolabela13/goldserviceseguros/claude/project-thread-dzlxa2/agenda-instagram/gold-logo.jpg')).blob();
+window.opener.postMessage({goldLogo:new File([b],'gold-logo.jpg',{type:'image/jpeg'})},'*');s.textContent='enviado';setTimeout(function(){window.close()},1500);
+}catch(e){s.textContent='erro '+e}})();
+</script></body></html>
