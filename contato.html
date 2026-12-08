@@ -100,14 +100,10 @@
     <div class="card" style="padding:40px">
       <span class="kicker" style="margin-bottom:24px;display:inline-flex">Fale com a gente</span>
       <h3 style="font-size:28px;margin:24px 0 32px">Envie sua mensagem.</h3>
-      <form name="contato" method="POST" action="https://formsubmit.co/victor@goldseguros.com.br">
+      <form name="contato" data-envio="contato">
         <input type="hidden" name="_subject" value="Nova mensagem de contato (site)">
-        <input type="hidden" name="_cc" value="matheus@goldseguros.com.br">
-        <input type="hidden" name="_next" value="https://goldserviceseguros.com.br/obrigado.html">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
         <input type="hidden" name="origem" value="">
-        <p style="display:none"><label>Não preencher: <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
         <div class="grid grid-2 form-grid-2">
           <div class="form-field">
             <label>Nome completo</label>
