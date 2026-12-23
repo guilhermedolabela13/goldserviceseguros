@@ -112,5 +112,17 @@
   "titulo": "LinkedIn: D&O para corretores",
   "slides": 6,
   "story": false
+ },
+ {
+  "id": "20-natal-parceiros",
+  "titulo": "Card de Natal para parceiros",
+  "slides": 1,
+  "story": false
+ },
+ {
+  "id": "21-natal-parceiros-story",
+  "titulo": "Card de Natal para parceiros",
+  "slides": 1,
+  "story": true
  }
 ]
