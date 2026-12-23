@@ -79,7 +79,7 @@ function slides(post){
   const W=1080,H=story?1920:1350,n=post.slides.length;
   const nn=post.id.slice(0,2);
   const fundo=existsSync(`${OUT}/assets/fundos/${nn}.jpg`)?`../../assets/fundos/${nn}.jpg`:null;
-  const corCapa=Number(nn)%2?'navy':'claro';
+  const corCapa=post.cor||(Number(nn)%2?'navy':'claro');
   return post.slides.map((s,i)=>{
     let body='',topo='',cls;
     // cor: a peça com imagem segue a cor do fundo gerado; os slides internos alternam; o CTA de carrossel é sempre navy
