@@ -1,0 +1,34 @@
+{
+  "id": "05-atendimento-por-pessoa",
+  "titulo": "Atendimento por pessoa",
+  "pilar": "Gente Gold",
+  "formato": "post",
+  "referencia": "ref-dado-destaque",
+  "slides": [
+    {
+      "layout": "dado",
+      "numero": "1",
+      "titulo": "para acessar *várias seguradoras* parceiras.",
+      "corpo": "Atendimento por pessoa, não por protocolo.",
+      "extras": [
+        {
+          "numero": "500+",
+          "rotulo": "corretores parceiros"
+        },
+        {
+          "numero": "7 dias",
+          "rotulo": "para aprovar o cadastro"
+        }
+      ],
+      "imagem": "assets/fotos/celular.jpg",
+      "unidade": "cadastro"
+    }
+  ],
+  "legenda": "Corretor não pode esperar fila. Na Gold, o parceiro fala com uma pessoa que conhece a carteira dele, e acessa várias seguradoras com um cadastro só.\n\nQuer operar assim? Link na bio.",
+  "hashtags": [
+    "#corretordeseguros",
+    "#assessoriadeseguros",
+    "#goldserviceseguros"
+  ],
+  "rodape_legal": "Gold Service Seguros · Assessoria de seguros · CNPJ 10.875.768/0001-62"
+}
