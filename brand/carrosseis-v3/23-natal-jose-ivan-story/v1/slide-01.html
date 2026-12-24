@@ -1,34 +1,34 @@
 <!doctype html>
-<!-- Card de Natal assinado por José Ivan: fundo 3D do Codex (sem pessoa) + recorte da foto real do site por cima, sem sombra nem degradê. -->
+<!-- Card de Natal do José Ivan v2: fundo 3D do Codex (bolas nas laterais, centro livre) + recorte limpo da foto real, centralizado. Sem sombra nem degradê. -->
 <html lang="pt-BR"><head><meta charset="utf-8"><style>
 @font-face{font-family:"Inter";src:url("../../../fonts/Inter.woff2") format("woff2");font-weight:300 800}
 @font-face{font-family:"Fraunces";src:url("../../../fonts/Fraunces-Italic.woff2") format("woff2");font-weight:300 700;font-style:italic}
-:root{--navy:#061C37;--ivory:#FAF6E8;--g5:#D7B05A;--g1:#F8D077;--m:80px}
+:root{--ivory:#FAF6E8;--g5:#D7B05A;--g1:#F8D077}
 *{box-sizing:border-box}html,body{margin:0;overflow:hidden}
 body{position:relative;font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;color:var(--ivory);
-  background:#011A35 url('../../assets/fundos/22.jpg') no-repeat;background-size:1080px 1620px;background-position:center bottom}
+  background:#001832 url('../../assets/fundos/22-o1.jpg') no-repeat center top/1080px auto}
 h1,p{margin:0}
 em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500;color:var(--g1);letter-spacing:-.01em}
-.topo{position:absolute;left:var(--m);right:var(--m);top:64px;display:flex;align-items:center;justify-content:space-between;z-index:2}
-.topo .eb{font-size:21px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--g1)}
-.topo img{width:46px;height:46px}
-.miolo{position:absolute;left:var(--m);right:var(--m);top:220px;display:flex;flex-direction:column;gap:32px;z-index:2}
-.titulo{font-size:90px;line-height:1.04;font-weight:600;letter-spacing:-.035em}
-.titulo em{font-size:1.06em}
-.fio{width:120px;height:2px;background:var(--g5)}
-.apoio{font-size:36px;line-height:1.4;color:#DCE3ECcc}
-.ass{display:flex;flex-direction:column;gap:4px}
-.ass b{font-size:36px;font-weight:600;color:var(--ivory)}
-.ass span{font-size:26px;color:#DCE3ECcc}
-.pessoa{position:absolute;bottom:0;right:-10px;height:920px;z-index:1}
+.miolo{position:absolute;left:250px;right:250px;top:200px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:26px;z-index:2}
+.eb{font-size:20px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--g1)}
+.titulo{font-size:92px;line-height:1;font-weight:600;letter-spacing:-.035em}
+.titulo em{display:block;font-size:1.08em}
+.fio{width:100px;height:2px;background:var(--g5)}
+.apoio{font-size:32px;line-height:1.4;color:#DCE3ECcc}
+.pessoa{position:absolute;bottom:0;left:191px;height:1120px;z-index:1}
+.ass{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:22px 0 26px;background:#001832;text-align:center;display:flex;flex-direction:column;gap:4px}
+.ass b{font-size:36px;font-weight:600}
+.ass span{font-size:25px;color:#DCE3ECcc;letter-spacing:.02em}
+.logo{position:absolute;right:64px;bottom:34px;width:42px;z-index:4}
 </style></head>
 <body data-size="1080x1920" style="width:1080px;height:1920px">
-  <div class="topo"><span class="eb">Boas festas</span><img src="../../assets/monograma.svg" alt=""></div>
   <div class="miolo">
+    <span class="eb">Boas festas</span>
     <h1 class="titulo">Feliz Natal, <em>parceiro.</em></h1>
     <div class="fio"></div>
-    <p class="apoio">Obrigado por mais um ano de confiança na Gold. Que 2027 traga saúde, boas vendas e muitas conquistas para você e sua família.</p>
-    <div class="ass"><b>José Ivan Horta Fonseca</b><span>Sócio Fundador e Diretor · Gold Service Seguros</span></div>
+    <p class="apoio">Obrigado por mais um ano de confiança na Gold. Que 2027 traga saúde, boas vendas e muitas conquistas.</p>
   </div>
   <img class="pessoa" src="../../assets/fotos/jose-ivan-recorte.png" alt="José Ivan Horta Fonseca">
+  <div class="ass"><b>José Ivan Horta Fonseca</b><span>Sócio Fundador e Diretor · Gold Service Seguros</span></div>
+  <img class="logo" src="../../assets/monograma.svg" alt="">
 </body></html>
